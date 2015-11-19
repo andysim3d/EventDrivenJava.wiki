@@ -23,7 +23,8 @@ Then write like:
 
     /*trigger event*/
     event.trigger();
+
+    /*remove handler*/
+    event.remove(shand);
 `
-    `/*remove handler*/`
-    `event.remove(shand);`
 
