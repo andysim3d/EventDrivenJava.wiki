@@ -4,7 +4,7 @@ Welcome to the EventDrivenJava wiki!
 This repo is a simple event driven framework written by Core Java. Mainly use Java.lang.Reflection to implement Event trigger.
 
 To use this, first import all classes.
-Then write like:
+Then write like below.
 
 `
         /*new Event*/
