@@ -5,27 +5,25 @@ This repo is a simple event driven framework written by Core Java. Mainly use Ja
 
 To use this, first import all classes.
 Then write like:
-``
-/*new Event*/
-IEvent event = new Event("Event_name");
+`
+    /*new Event*/
+    IEvent event = new Event("Event_name");
 
-/*Event arguments*/
-IEventArgs args= new EventArgs(Object [] your_parameter);
-event.setParam(args);
+    /*Event arguments*/
+    IEventArgs args= new EventArgs(Object [] your_parameter);
+    event.setParam(args);
 
-/*Event Handler*/
-IHandler nshand = new NonStaticMethods( Object obj, Method trigger_method); //member method;
-IHandler shand = new StaticMethod(Method static_trigger_method); //static method
+    /*Event Handler*/
+    IHandler nshand = new NonStaticMethods( Object obj, Method trigger_method); //member method;
+    IHandler shand = new StaticMethod(Method static_trigger_method); //static method
 
-/*register handler to event*/
-event.register(nshand);
-event.register(shand);
+    /*register handler to event*/
+    event.register(nshand);
+    event.register(shand);
 
-/*trigger event*/
-event.trigger();
+    /*trigger event*/
+    event.trigger();
+`
+    `/*remove handler*/`
+    `event.remove(shand);`
 
-/*remove handler*/
-event.remove(shand);
-
-
-``
