@@ -30,5 +30,5 @@ Then write like below.
 
     /*remove handler*/
     event.remove(shand);
-`
+
 
