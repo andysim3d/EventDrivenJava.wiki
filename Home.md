@@ -10,8 +10,8 @@ Then write like below.
 
 `
 
-        /*new Event*/
-        IEvent event = new Event("Event_name");
+    /*new Event*/
+    IEvent event = new Event("Event_name");
 
     /*Event arguments*/
     IEventArgs args= new EventArgs(Object [] your_parameter);
