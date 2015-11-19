@@ -5,8 +5,8 @@ This repo is a simple event driven framework written by Core Java. Mainly use Ja
 
 To use this, first import all classes.
 Then write like:
-`
-    /*new Event*/
+
+`    /*new Event*/
     IEvent event = new Event("Event_name");
 
     /*Event arguments*/
